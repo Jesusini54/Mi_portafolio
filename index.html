@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="My portfolio">Mi portafolio</title>
+    <link rel="stylesheet" href="style.css"> <!--Vinculacion a archivo css-->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet"> <!-- Importa la fuente Montserrat (pesos 300 y 600) desde Google Fonts para estilizar el texto -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- dE AQUI SACAMOS LOS ICONOS DE LAS HABILIDADES.-->
+
+</head> <!--Cabeza de pagina-->
+
+<body> <!-- Cuerpo de pagina-->
+    <header> <!-- elementos del menu principal-->
+        <div class="perfil">  <!-- contenedor de informacion-->
+             <img src="assets/Imagen de WhatsApp 2025-08-24 a las 17.54.05_11788468.jpg" alt="Mi foto" width="200px"> <!-- Insertamos imagen-->
+             <h1>Jesus Gabriel Sierra Higuera</h1> <!--Titulos Grandes-->
+             <p  data-en="Web Developer | Creative | Innovative">Desarrollador Web | Creativo | Innovador</p> <!-- Parrafos-->
+        </div>
+    </header> <!-- Cierre del menu principal-->
+    
+     <!-- Cada enlace tiene su traducción -->
+    <nav> <!-- Agrupa enlaces y crea secciones-->
+        <!-- Enlaces del menú -->
+         <div class="menu" id="menu">
+        <a href="#Sobre-mi" data-en="About Me">Sobre mi</a> <!-- Crear enlaces-->
+        <a href="#Habilidades" data-en="Skills">Habilidades</a> <!-- Crear enlaces-->
+        <a href="#Proyectos" data-en="Projects">Proyectos</a> <!-- Crear enlaces-->
+        <a href="#Contacto" data-en="Contact">Contacto</a> <!-- Crear enlaces-->
+
+
+   <!-- Botón para traducir -->
+        <button id="btn-traducir"> 🌐 English </button>
+        </div>
+    </nav>
+
+<main> <!-- Define el contenido principal de la web-->
+    <section id="Sobre-mi"> <!-- Agrupamos el contenido sobre mi-->
+        <h2 data-en="About Me">Sobre mí</h2> <!-- Subtitulo de segundo nivel-->
+        <p data-en="I am a systems technician in training, with experience in technical support, equipment maintenance, and networks. I am passionate about learning and developing practical projects that are useful, solve problems, make tasks easier, and allow me to make the most of my skills. I stand out for my responsibility, commitment, and eagerness to keep growing in the tech field."> Soy técnico laboral en sistemas en formación, con experiencia en soporte técnico, mantenimiento de equipos y redes. Me apasiona aprender y desarrollar proyectos prácticos que aporten utilidad, resuelvan problemas, faciliten tareas y me permitan aprovechar al máximo mis habilidades. Me destaco por la responsabilidad, el compromiso y las ganas de seguir creciendo en el ámbito tecnológico.</p>
+
+        <br>
+
+        <p data-en="In addition to HTML, CSS, and Python, I have started working with JavaScript. Although I am still learning it in depth, I include it in practical projects like this portfolio, using it to add interactivity (for example, the translation function).">Además de HTML, CSS y Python, he comenzado a trabajar con JavaScript. Aunque todavía estoy en proceso de aprenderlo a profundidad, lo incluyo en proyectos prácticos como este portafolio, aplicándolo para agregar interactividad (por ejemplo, la función de traducir la página).</p>
+
+    </section> <!-- Cerramos el contenido sobre mi-->
+
+    <section id="Habilidades"> <!-- Agrupamos el contenido relacionado-->
+        <h2 data-en="Skills">Habilidades</h2> <!-- Subtitulo de segundo nivel-->
+        <div class="skills"> <!-- Contenedor con la clase "skills" que agrupa las habilidades -->
+            <i class="fa-brands fa-html5 skill html">HTML</i> <!-- Icono de Font Awesome para HTML5, con clases adicionales para estilo y identificación -->
+            <i class="fa-brands fa-css3-alt skill css">CSS</i><!-- Icono de Font Awesome para CSS3, con clases adicionales para estilo e identificación -->
+            <i class="fa-brands fa-python skill python">PYTHON</i> <!-- Icono de Font Awesome para Python, con clases adicionales para estilo e identificación -->
+            <i class="fa-brands fa-js-square skill javascript">JavaScript</i> <!-- Icono de Font Awesome para JavaScript, con clases adicionales para estilo e identificación -->
+        </div>
+    </section> <!-- Cerramos la agrupacion del contenido-->
+
+    
+   <section id="Proyectos"> <!-- Agrupamos el contenido de proyectos-->
+  <h2 data-en="Projects">Proyectos</h2> <!-- Subtitulo de segundo nivel-->
+  <br> <!--Separacion-->
+
+  <div class="acordeon"> <!-- contenedor de informacion-->
+
+    <!-- Proyecto 1 -->
+    <div class="acordeon-item">
+      <h3 class="acordeon-titulo"
+        data-en="Project 1: Python Video Game (Pac-Man)">
+        Proyecto 1: Videojuego en Python (Pac-Man)
+      </h3>
+      <div class="acordeon-contenido">
+        <p data-en="In this project, I developed a video game in Python using the Pygame library and a MySQL database to store player information (name, scores, and number of games played). The game is inspired by Pac-Man and includes three difficulty levels. It was a final project carried out in collaboration with a classmate. It features a simple graphical interface and basic but functional gameplay for the scope of the project.">
+          En este proyecto desarrollé un videojuego en Python utilizando la librería Pygame y una base de datos en MySQL para registrar la información de los jugadores (nombre, puntajes y número de partidas). El juego está inspirado en Pac-Man e incluye tres niveles de dificultad. Fue un proyecto final realizado en conjunto con un compañero de curso. Cuenta con una interfaz gráfica sencilla y una jugabilidad básica, pero funcional para el alcance del proyecto.
+        </p>
+        <img src="assets/Proyecto Pac-man.jpg" alt="Proyecto Pac-man" width="200px"> 
+        <img src="assets/Proyecto Pac-man login.jpg" alt="Login Proyecto Pac-man" width="200px">
+      </div>
+    </div>
+
+    <!-- Proyecto 2 -->
+    <div class="acordeon-item">
+      <h3 class="acordeon-titulo"
+        data-en="Project 2: PDF Manager in Python">
+        Proyecto 2: Gestor de PDFs en Python
+      </h3>
+      <div class="acordeon-contenido">
+        <p data-en="This project consists of a PDF file manager developed in Python with a graphical interface. The application includes three main functions:">
+          Este proyecto consiste en un gestor de archivos PDF desarrollado en Python con interfaz gráfica. La aplicación incluye tres funciones principales:
+        </p>
+        <ul class="listado">
+          <li data-en="Merge multiple PDF files"> Unir varios archivos PDF</li>
+          <li data-en="Convert PDF to Word"> Convertir PDF a Word</li>
+          <li data-en="Convert Word to PDF"> Convertir Word a PDF</li>
+        </ul>
+        <p data-en="The idea originated during my work internship when a user needed to quickly merge several documents. At that time, I resolved the situation using external tools, but I was left with the desire to create my own solution leveraging my knowledge. From there, this project emerged, designed as a local and practical tool.">
+          La idea nació durante mis prácticas laborales, cuando un usuario necesitaba unir rápidamente varios documentos. En ese momento resolví la situación con herramientas externas, pero quedé con la inquietud de crear una solución propia aprovechando mis conocimientos. De ahí surgió este proyecto, pensado como una herramienta local y práctica.
+        </p>
+        <img src="assets/Proyecto PDF.png" alt="Interfaz grafica PDF" width="200px">
+        <img src="assets/PDF.png" alt="Icono pdf">
+      </div>
+    </div>
+
+  </div>
+</section> <!-- Cerramos agrupacion de contenido de proyectos-->
+
+ <section id="Contacto"> <!-- Agrupamos contenido de contacto-->
+    <h2 data-en="Contact">Contactos</h2> <!-- Subtitulo de segundo nivel-->
+    <p><a href="mailto:jesusg.sierrah@gmail.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-envelope">jesusg.sierrah@gmail.com</a></i></p> <!-- Parrafo-->
+
+    <p><a href="https://wa.me/3123668785" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp">WhatsApp</a></i></p>
+
+    <p><a href="https://www.linkedin.com/in/jesus-sierra-aa5674375/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"> LinkedIn</a></i></p> <!-- Parrafo con enlace directo a pagina-->
+    <p><a href="https://github.com/Jesusini54" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"> Github</a></i></p>
+ </section> <!-- Cerramos contenido de contacto-->
+</main>
+ 
+<footer> <!-- Ajusta el contenido final de la pagina -->
+    <p data-en="© Jesus Sierra - Personal Portfolio">© Jesus Sierra - Portafolio Personal</p>
+</footer> <!-- Cerramos el contenido final de la pagina -->
+
+<!-- Archivo con la lógica de traducción -->
+<script src="script.js"></script> <!--Vinculamos archivo Javascript-->
+
+</body>
+</html>

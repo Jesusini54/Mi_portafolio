@@ -1,0 +1,287 @@
+* { 
+    margin: 0; /* establece el margen para los cuatro lados */
+    padding: 0; /* Ayuda a ajustar el espacio interno entre el contenido y los bordes de un elemento*/
+    box-sizing: border-box; /*define cómo se calcula el ancho y el alto de un elemento web */
+    font-family:'Poppins', sans-serif; /*Especifica una lista de fuentes que se aplicará al texto */
+}
+
+body { /*Cuerpo de pagina */
+    font-family: 'Montserrat', sans-serif; /* Define la fuente principal como Montserrat con una fuente de respaldo sans-serif */
+    background: linear-gradient(135deg, #f5f6fa, #e6ecf3); /*Define el fondo de un elemento*/
+    color: #2f3640; /*Establecemos colores del texto */
+    line-height: 1.6; /*Define la altura entre  lineas texto */
+}
+
+header { /*Encabezado seccion superior de la pagina*/
+     text-align: center;/*Alinea el texto e imagenes del encabezado de la pagina */
+     padding: 2rem; /*ajustar espacio entre el encabezado de la parte superior hasta la de donde empieza la informacion */
+     background: linear-gradient(135deg, #00a8ff, #9c88ff); /*Agregamos color al encabezado de forma mezclada y suave - Degradada y necesitamos dos colores para hacer este efecto*/
+     color: white; /*Le damos color a las letras del encabezado*/
+}
+
+header img { /*Encabezado de imagen*/
+    width: 150px; /*Le establecemos el ancho a la imagen*/
+    border-radius: 15%; /*Le da bordes a la imagen*/
+    margin-bottom: 1rem; /* establece un espacio entre el texto de inferior con la imagen*/
+}
+
+nav{ /*estilo para la agrupacion de los links o secciones */
+ display: flex; /*Contenedor flexible,controla distribucion, tamaño y alineacion */
+ justify-content: center; /*Justifica el texto al centro de la pagina, en este caso las secciones de enlace*/
+ gap: 2rem;/* establece espacio entre filas y columnas, en este caso entre los enlaces*/
+ background: #233a78; /*Define el color de fondo en el apartado de los enlaces */
+ padding: 1rem; /*ajusta el espacio entre la parte superior hasta la inferior del area de los enlaces */
+ position: relative;
+}
+
+nav a {
+    color: white;/*Le da color a los textos de las imagenes */
+    text-decoration: none; /*Le cambia el aspecto al los enlaces quitandoles la forma basica -  cambia apariencia de las lineas de texto como subrayados, tachados o lineas sobre el texto.*/
+    font-weight: bold; /* Controla el grosor del texto */
+    transition: color 0.3s ease;
+}
+
+
+nav a:hover { /*Aplica un estilo a los enlaces al pasar el mouse al frente de ellos. */
+    color: #ffcc00;
+}
+
+/* 📱 En pantallas pequeñas, se apila vertical */
+@media (max-width: 600px) {
+    nav {
+        display: grid; /* 🔹 Cambiamos flex a grid */
+        grid-template-columns: repeat(2, 1fr); /* Dos columnas */
+        gap: 1.5rem; /* establece espacio entre filas y columnas, en este caso entre los enlaces*/
+    }
+}
+
+main{/*Contenido Principal de la pagina*/
+    padding: 2rem; /*crea un espacio interno entre el contenido de un elemento y su borde */
+    max-width: 900px; /*define el ancho maximo que ocupa la informacion principal del texto en este caso. Nunca excederá ese valor adecuandose a la pantalla*/
+    margin: auto; /*Empuja el elemento hacia afuera, generando un área vacía que no forma parte del propio contenido o fondo del elemento.  */
+}
+
+section {
+ margin-bottom: 2rem; /*establece un espacio entre el texto de inferior con la seccion */
+ text-decoration: none;
+}
+
+.acordeon { 
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Contenedor de proyectos */
+.acordeon-item {
+    background: #f5f7fa;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    cursor:pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Efecto al pasar el mouse sobre la caja */
+.acordeon-item:hover { 
+    background: #d1dcef;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+
+}
+
+.acordeon-item h3 {
+    font-size: 1.1rem;
+    color: #1a2945;
+    transition: color 0.3s ease, letter-spacing 0.3 ease;
+}
+
+.acordeon-item:hover h3 {
+    color: #4f62b7;
+}
+
+.acordeon-titulo {
+    cursor:pointer;
+    background: #f5f5f5;
+    padding: 12px;
+    margin: 0;
+    border-radius: 5px;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.acordeon-titulo:hover{
+    background: #e0e0e0;
+}
+
+.acordeon-contenido {
+    display: none;/* Oculto por defecto */
+    padding: 12px;
+    border-left: 3px solid #ccc;
+    margin-bottom: 10px;
+}
+
+.acordeon-item.activo .acordeon-contenido {
+    display: block; /* Se muestra cuando el item está activo */
+}
+
+
+
+
+.listado{
+    list-style-position:inside; /* Mueve los puntos hacia adentro */
+    text-align:justify;  /* Centra texto y puntos */
+    padding: 0.4rem; /*crea un espacio interno entre el contenido de un elemento y su borde */
+}
+
+.hability {
+    list-style-position: inside; /* Mueve los puntos hacia adentro */
+    text-align: justify; /* Centra texto y puntos */
+}
+
+footer { /*pie de pagina, ultima parte de la pagina*/
+    text-align: center;/*Alinea el texto e imagenes del pie de pagina */
+    padding: 1rem;/*crea un espacio interno entre el contenido de un elemento y su borde */
+    background: #273c75; /*Define el color de fondo en el apartado del pie de pagina */
+    color: white;/*Le da color a las letras del pie de pagina */
+    margin-top: 2rem;/*Establece un margen superior de 2rem para separar el elemento de los de arriba. */
+}
+
+@media (max-width: 600px) { /* Aplica los estilos dentro de este bloque solo cuando el ancho de la pantalla es 600px o menos */
+ nav {
+    flex-direction: column; /* Cambia la dirección del diseño flexible a vertical (columna) en lugar de horizontal */
+    gap: 1rem; /* Establece un espacio de 1rem entre los elementos hijos del nav */
+ }
+}
+
+#Contacto a { /*Apartado de contacto */
+    text-decoration: none; /* quita subrayado de links*/
+    color: inherit; /* un color moderno */
+    background: linear-gradient(135deg, #f5f7fa, #e6ecf3);
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold; /* letra llamativa */
+    display: inline-block; /* permite margen/padding */
+    margin: 8px 0; /* espacio entre contactos */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* animación sutil */
+}
+
+#Contacto a:hover { /* Aplica estilos a los enlaces dentro del elemento con id="Contacto" cuando el cursor pasa por encima */
+  /* Aquí puedes definir efectos como cambio de color, tamaño o transiciones */
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+.skills { /* Define estilos para elementos con la clase "skills" */
+    display: flex; /* Establece un contenedor flexible (flexbox) para organizar los hijos en línea */
+    gap: 2rem; /* Crea un espacio de 2rem entre los elementos hijos */
+    font-size: 2rem; /* Establece el tamaño de fuente (y por ende el tamaño de los iconos) en 2rem */
+    justify-content: center; /* Centra horizontalmente los elementos hijos dentro del contenedor */
+    margin-top: 1rem; /* Añade un margen superior de 1rem para separar del contenido anterior */
+    transition: transform 0.3s ease;/* Aplica una transición de 0.3 segundos a la propiedad transform  */
+    cursor: pointer; /* Cambia el cursor a una mano indicadora cuando el ratón está sobre el elemento, sugiriendo que es interactivo */
+}
+
+/* 📱 En pantallas pequeñas cambia a grid */
+@media (max-width: 600px) {
+    .skills {
+        display: grid; /* 🔹 Cambiamos flex a grid */
+        grid-template-columns: repeat(2, 1fr); /* Dos columnas */
+        gap: 1.5rem;
+    }
+}
+
+
+.html { color: #e34c26;} /*Colores de letras*/
+.css { color: #264de4;} /*Colores de letras*/
+.python { color: #3776ab;} /*Colores de letras*/
+.javascript { color:#f7df1e } /*Colores de letras*/
+
+/*Animacion al pasar el mouse*/
+
+.skill:hover { /* Aplica estilos a elementos con la clase "skill" cuando el cursor pasa por encima */
+    animation: wiggle 0.5s ease infinite; /* Inicia una animación llamada "wiggle" con duración de 0.5 segundos, función de temporización "ease" y repetición infinita */
+} 
+
+@keyframes wiggle {  /* Define la animación "wiggle" con diferentes etapas de transformación */
+    0%, 100% { transform: translateX(0); } /* En el 0% y 100% del ciclo, no hay desplazamiento horizontal */
+    25% { transform: translateX(-5px); } /* A los 25%, desplaza el elemento 5px hacia la izquierda */
+    75% { transform: translateX(5px); } /* A los 75%, desplaza el elemento 5px hacia la derecha */
+
+}
+
+.fa-github { 
+    color: #181717; /* negro característico de GitHub */
+    margin-right: 8px; /* Añade un margen de 8px a la derecha del icono para separarlo del siguiente elemento */
+
+}
+
+#Contacto i { 
+    margin-right: 8px; /* Añade un margen de 8px a la derecha de los iconos dentro del elemento con id="Contacto" para separarlos */
+    font-size: 1.2rem; /* Define el tamaño de fuente de los iconos dentro de #Contacto como 1.2 veces el tamaño base, ajustando su tamaño visual */
+}
+
+/* Colores específicos */
+.fa-envelope { color: #e84118;}  /* rojo correo */
+.fa-whatsapp { color: #25d366;}  /* verde WhatsApp */
+.fa-linkedin { color: #0077b5;} /* azul LinkedIn */
+.fa-github { color: #181717;} /* negro GitHub */
+
+
+#btn-traducir { /*Estilo para boton de traducción */
+    margin: 0rem; /* Establece un margen de 1rem alrededor del botón para separarlo de otros elementos */
+    padding: 0.5rem ; /* Agrega relleno interno: 0.5rem arriba/abajo, 1rem a los lados para un mejor aspecto */
+    background: #273c75;  /* Define el color de fondo del botón en azul oscuro */
+    color: white; /* Establece el color del texto en blanco para contraste con el fondo */
+    border: none; /* Elimina cualquier borde predeterminado del botón */
+    border-radius: 8px; /* Redondea las esquinas del botón con un radio de 8px */
+    cursor: pointer; /* Cambia el cursor a una mano al pasar sobre el botón, indicando que es clickeable */
+    font-weight: bold; /* Hace que el texto dentro del botón sea negrita para mayor énfasis */
+    transition: 0.3s; /* Aplica una transición suave de 0.3 segundos para cambios en propiedades como fondo o color */
+}
+/* Estilo cuando el usuario pasa el ratón sobre el botón */
+#btn-traducir:hover {
+    background: #fbc531; /* Cambia el color de fondo a amarillo brillante al pasar el ratón */
+    color: black; /* Cambia el color del texto a negro para mantener legibilidad con el nuevo fondo */
+}
+
+.menu { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap; /* 🔹 Permite que bajen de línea si no hay espacio */
+}
+
+@media (max-width: 600px) {
+    .menu {
+        flex-direction: column; /* 🔹 Poner en columna */
+        align-items: flex-start; /* 🔹 Alinear a la izquierda */
+        gap: 1rem;  /* 🔹 Separación más cómoda */
+    }
+
+    .menu #btn-traducir {
+        display: flex; /* Alinear icono con texto */
+        cursor: pointer; /* Manito al pasar */
+        font-size: 1rem; /* Igual tamaño que enlaces */  
+    }
+}
+
+.acordeon-item img {
+    gap: 1rem;
+    justify-content: center;
+    margin: 0.5rem auto; /* Centra cada imagen */
+    max-width: 220px; /* Ancho máximo igual para todas */
+    height: 150px; /* Alto fijo para uniformarlas */
+    object-fit: cover;  /* Ajusta la imagen sin deformar */
+    border-radius: 3px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;/* Animación suave */
+}
+
+.acordeon-item img:hover {
+    transform: scale(1.05); /* Se agranda un poquito */
+}
